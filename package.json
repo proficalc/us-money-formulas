@@ -1,0 +1,12 @@
+{
+  "name": "us-money-formulas",
+  "version": "1.0.0",
+  "description": "Dependency-free US personal finance formulas with 2026 tax figures: mortgage payment, income needed for a home, federal income tax, FICA, take-home pay.",
+  "main": "index.js",
+  "files": ["index.js", "README.md", "LICENSE"],
+  "scripts": { "test": "node test.js" },
+  "keywords": ["mortgage", "tax", "paycheck", "take-home-pay", "fica", "federal-income-tax", "2026", "calculator", "finance"],
+  "homepage": "https://proficalc.com/",
+  "author": "Mohammad Rafiq (https://proficalc.com)",
+  "license": "MIT"
+}
